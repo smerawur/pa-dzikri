@@ -5,7 +5,7 @@
 </head>
 <body>
     <h2>Form Pembelian Barang di mimake</h2>
-    <form action="proses_supermarket.php" method="post">
+    <form action="proses_mimake.php" method="post">
         <label for="nama_pembeli">Nama Pembeli:</label><br>
         <input type="text" name="nama_pembeli" required><br><br>
 
@@ -41,4 +41,5 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 } else {
     echo "Data belum dikirim.";
 }
+
 ?>
