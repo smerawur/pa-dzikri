@@ -8,10 +8,8 @@
                 font-family: Arial, sans-serif;
                 background-color: #f0f0f0;
                 padding: 20px;
+                text-align: center;
             }
-            h2 {
-            text-align: center;
-        }
         </style>
     </head>
     <body>
@@ -48,4 +46,5 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         echo "<p><strong>Pengarang:</strong> $pengarang</p>";
         echo "<p><strong>Tahun Terbit:</strong> $tahun</p>";
         echo "<p><strong>Penerbit:</strong> $penerbit</p>";
+
 }
